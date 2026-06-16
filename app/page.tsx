@@ -92,6 +92,9 @@ export default function TurboMarketingLanding() {
             <a href="#faq" className="hover:text-white">
               FAQ
             </a>
+            <a href="/diagnostico" className="text-[#A3E635] hover:opacity-90">
+              Diagnóstico grátis
+            </a>
           </nav>
           <a
             href={WHATSAPP_LINK}
